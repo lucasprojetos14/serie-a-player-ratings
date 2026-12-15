@@ -1,0 +1,9 @@
+# Runs in Google Colab (google.colab and Drive are provided by the runtime)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+requests>=2.31
+Pillow>=10.0
+playwright>=1.40
+google-api-python-client>=2.100  # only for the optional Drive cache restore
