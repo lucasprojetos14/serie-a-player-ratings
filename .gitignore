@@ -1,0 +1,17 @@
+# Local data, caches and generated content are never versioned
+data/*
+!data/README.md
+api/
+dados/
+saidas/
+*.csv
+*.parquet
+*.json.gz
+*.png
+*.mp4
+# Secrets
+.env
+*.key
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
